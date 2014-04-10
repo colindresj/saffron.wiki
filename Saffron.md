@@ -1,0 +1,1 @@
+Saffron is a collection of sass mixins and helpers that make adding CSS3 animations and transitions much simpler. Just include a mixin in your sass declaration, then set any configuration using variables and mixin parameters.
