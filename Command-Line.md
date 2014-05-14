@@ -1,12 +1,12 @@
 If you've installed the Saffron gem, you'll have access to a few Saffron commands.
 
-`saffron install`
+* `saffron install`
 
-`saffron update`
+* `saffron update`
 
-`saffron help` `saffron --help` `saffron -h`
+* `saffron help` `saffron --help` `saffron -h`
 
-`saffron version` `saffron --version` `saffron -v`
+* `saffron version` `saffron --version` `saffron -v`
 
 If you want to use the CLI without installing the gem (maybe you're pulling from the git repo), you'll have to use `bundle exec` before a command:
 
