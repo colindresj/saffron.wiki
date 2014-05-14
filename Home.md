@@ -8,9 +8,9 @@ The current released version is `0.2.2`
 If you like the project, go ahead and [tweet it out](http://twitter.com/home?status=Great%20new%20sass-based%20animation%20library%20Saffron%20by%20@corporadobob%20http://colindres.me/saffron" target="_blank").
 
 ## Change Log
-### 0.2.0
+#### 0.2.0
 Initial public release
-### 0.2.1
+#### 0.2.1
 Make available through Bower
-### 0.2.2
+#### 0.2.2
 Bug fixes and variable namespacing
