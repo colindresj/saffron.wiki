@@ -12,6 +12,6 @@ If you want to use the CLI without installing the gem (maybe you're pulling from
 
 `bundle exec saffron <command>`
 
-The `help` command can be run on its own, or with a command following it. If you follow `help` or any of its aliases with a command, you'll get help information for that specific command.
+The `help` command can be run on its own, or with a command following it. If you follow `help` or any of its aliases with a command, you'll get help information for that specific command. For example:
 
 `saffron -h install`
