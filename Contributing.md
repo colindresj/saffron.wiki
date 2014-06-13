@@ -35,3 +35,6 @@ If you want to contribute or fork your own version, go right ahead. Look below i
 ### Ruby
 * Use double quotes
 * Use Aruba step definitions when possible
+
+### Contributors
+Big thanks to[@DeProdigy](https://github.com/deprodigy) for contributing mixins.
