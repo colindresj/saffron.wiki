@@ -5,7 +5,7 @@ Saffron is a collection of Sass mixins and helpers that make adding CSS3 animati
 
 The current released version is `0.2.2`
 
-If you like the project, go ahead and [tweet it out](http://twitter.com/home?status=Great%20new%20sass-based%20animation%20library%20Saffron%20by%20@corporadobob%20http://colindres.me/saffron" target="_blank").
+If you like the project, go ahead and [tweet it out](http://twitter.com/home?status=Great%20new%20sass-based%20animation%20library%20Saffron%20by%20@corporadobob%20http://colindresj.github.io/saffron" target="_blank").
 
 ## Change Log
 #### 0.2.0
