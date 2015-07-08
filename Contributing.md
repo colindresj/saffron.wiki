@@ -38,4 +38,5 @@ If you want to contribute or fork your own version, go right ahead. Look below i
 
 ### Contributors
 Big thanks to[@DeProdigy](https://github.com/deprodigy) for contributing mixins.
+
 Thanks to [@willhoag](https://github.com/willhoag) for porting Saffron over to Stylus. Check out [Saffron-Stylus](https://github.com/willhoag/saffron-stylus).
