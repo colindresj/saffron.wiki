@@ -16,5 +16,5 @@ Initial public release
 Make available through Bower
 #### 0.2.2
 Bug fixes and variable namespacing
-#### 0.2.2
+#### 0.2.3
 Prefix internal mixins with `u-` to prevent clashing with other mixins
